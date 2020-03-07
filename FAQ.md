@@ -1,5 +1,3 @@
-# FAQ
-
 ### 1. How can I change the color of the elevation plot?
 
 There are multiple options to achieve this:
